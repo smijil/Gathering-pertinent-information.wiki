@@ -1,0 +1,4 @@
+### 10.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+## 1.INTERGATED CIRCUITS:
+An integrated circuit (IC), sometimes called a chip or microchip, is a semiconductor wafer on which thousands or millions of tiny resistors, capacitors, and transistors are fabricated. An IC can function as an amplifier, oscillator, timer, counter, computer memory, or microprocessor.
+![ic](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiEqv_3gJjgAhXNF3IKHciXCYAQjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.autodesk.com%252Fproducts%252Feagle%252Fblog%252Fprinted-circuit-boards-10000-feet-introduction-electronics-beginners%252F%26psig%3DAOvVaw32Od4BPCHQVzrc-XbBfFov%26ust%3D1549023563869216&psig=AOvVaw32Od4BPCHQVzrc-XbBfFov&ust=1549023563869216)
