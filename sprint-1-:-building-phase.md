@@ -237,5 +237,6 @@ void loop()
 
 
 ## BUILT-SUBSYSTEM PHOTO
-![IMG-20190421-WA0025](https://user-images.githubusercontent.com/46927366/56469327-38895480-6456-11e9-8520-5339757de854.jpg)
+![WhatsApp Image 2019-05-08 at 1 36 38 PM](https://user-images.githubusercontent.com/46953458/57360135-08042300-7197-11e9-83db-4459ec4df46f.jpeg)
+
 
