@@ -1,7 +1,8 @@
 # VIRTUAL INTEGRATION
 
 ## 3D MODEL OF ENTIRE SYSTEM
-![](https://user-images.githubusercontent.com/46929012/56468123-6d40e000-6445-11e9-917a-76482c475d24.png)
+![IMG-20190328-WA0010](https://user-images.githubusercontent.com/46953458/57364129-27ec1480-71a0-11e9-8b06-5a4f8f338f3b.jpg)
+
 
 
 ## FLOW CHART
