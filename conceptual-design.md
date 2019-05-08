@@ -27,7 +27,7 @@
 |Move the bot through gestures.|Moves the object.|
 |Stops giving gestures when the bot is at the place where the object is to be dropped. |Stops|
 |        |Places the object.|
-![Screenshot (32)](https://user-images.githubusercontent.com/46953458/57355063-cec5b600-718a-11e9-987b-b7784778da85.png)
+
 
 ## FUNCTIONAL TREE
 ![Screenshot (30)](https://user-images.githubusercontent.com/46953458/57354739-e8b2c900-7189-11e9-9133-146a03df08a1.png)
