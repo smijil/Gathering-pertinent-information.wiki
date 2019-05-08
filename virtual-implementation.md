@@ -35,7 +35,8 @@
 ![Screenshot (8)](https://user-images.githubusercontent.com/46953458/57350560-27da1d80-717c-11e9-99e9-86233393e64e.png)
 
 ## FLOW CHART
-![](https://user-images.githubusercontent.com/46929012/56374049-f4147380-621f-11e9-909b-7e173ef821b6.png)
+![Screenshot (39)](https://user-images.githubusercontent.com/46953458/57357602-ebfd8300-7190-11e9-95a8-123a3f779671.png)
+
 
 ## CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/46929012/56374217-4190e080-6220-11e9-982c-a17d869cfbf4.png)
