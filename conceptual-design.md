@@ -1,4 +1,4 @@
-## problem defination 
+## Problem Definition 
 Design a tank that is gesture controlled, electrically well insulated, is safe with enough space to store missiles
 and easy to use, with specific number of gestures, limited range of wireless transmission, limited size of the tank
 and limited line of sight and has to be build in an affordable range of price. 
