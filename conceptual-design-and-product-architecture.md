@@ -23,25 +23,22 @@
 DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
 1|MAXIMUM RANGE|0|Both the designs will have the same range.
-1|EASY USAGE|-7|The design 1 is based on pulley, whose thread can sometimes get entangled.
-1|GESTURE CONTROL|-8|Both of them are gesture controlled,but controlling a pulley system would be more complicated.
-1|Alternate device control|-4|Controlling a pulley drive will require more control than linkage
+1|EASY USAGE|-7|The design 1 is based on spring shooting, whose spring is difficult and can sometimes the spring might come out.
+1|GESTURE CONTROL|-8|Both of them are gesture controlled,but controlling a spring system would be more complicated.
+1|Alternate device control|-4|Controlling a spring will require more control than linkage
+2|MAXIMUM RANGE|0|Both the designs will have the same range.
+2|EASY USAGE|-7|The design 3 is based on wooden cross mechanism..
+2|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a wooden cross mechanized shooting unit would be more complicated, as it might get weak at the cross.
+2|Alternate device control|-4|Controlling a wooden cross mechanism will be better to operate.
 3|MAXIMUM RANGE|0|Both the designs will have the same range.
-3|EASY USAGE|-7|The design 3 is based on scissor mechanism,the crane arm is less voluntary.
-3|GESTURE CONTROL|0|Both of them are gesture controlled,but controlling a scissor mechanized crane arm would be more complicated, as it is comparatively less voluntary.
-3|Alternate device control|-4|COntrolling a scissor will require more control than linkage.
-4|MAXIMUM RANGE|0|Both the designs will have the same range.
-4|EASY USAGE|-7|The design 4 is based on 4 linkage mechanism,, which is less convenient than 5 linkage mechanism.
-4|GESTURE CONTROL|0|Both of them are gesture controlled.
-4|Alternate device control|0|controlling both is almost the same
-5|MAXIMUM RANGE|0|Both the designs will have the same range.
-5|EASY USAGE|7|The design 5 is based on a 6 linkage-pulley hybrid, which is more easier to use that a 5 linkage mechanism..
-5|GESTURE CONTROL|0|Both of them are gesture controlled.
-5|Alternate device control|0|controlling both is almost the same
+3|EASY USAGE|-7|The design 4 is based on 4 rubber band mechanism, which is less convenient than the spring and wooden cross mechanism.
+3|GESTURE CONTROL|0|Both of them are gesture controlled.
+3|Alternate device control|0|controlling is almost the same.
+4|MAXIMUM RANGE|The range is same.
+4|EASY USAGE|This design is based on a spark chamber, which ignites the fuel to shoot, it is very complex system to make and maintain.
+4|ALTERNATE DEVICE CONTROL| controls are very complex and not easy.
 
-
-## SELECTED DESIGN- DESIGN 5
-
+## SELECTED DESIGN- DESIGN 2
 ![design 5](https://user-images.githubusercontent.com/46929012/53076068-c1e2e000-3514-11e9-816f-885000b06bbe.jpg)
 
 ![](![53038494-e900c980-34a2-11e9-9330-583d82d7b0b0](https://user-images.githubusercontent.com/46936484/53070525-737a1500-3505-11e9-9674-1d7b61bb6968.jpg))
@@ -54,42 +51,28 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 |S.I |  Sub System name|
 |-|-|
 |1|Movement and sense|
-|2|Gesture glove|
-|3|Crane arm and Control| |
+|2|shooting unit and Control| |
 
 
 # System interaction details table
 
- ## Sub System 3(CRANE ARM AND CONTROL) 
+ ## Sub System 1(shooting AND CONTROL) 
 
--|Sub System 1(Movement and sense)|Sub System 2(Gesture glove)|
+-|Sub System 1(Movement and sense)|Sub System 2(shooting unit)|
 -|-|-|
-Data Interaction|-|Data is received and sent to crane arm.||
+Data Interaction|-|Data is received and sent to shooting unit.||
 Material Interaction|-|-|
 Energy Interaction|-|-|
-Spatial interaction|The crane arm system will be kept above the movement system|-|
-
-
-## Sub System 2(GESTURE GLOVE)
-
-|-|Sub System 1(Movement and sense)|Sub System 3(Crane arm and control)|
-|-|-|-|
-|Data Interaction|Gesture based movement requires data transfer.|Data is sent from gesture glove to the arm to take its task into action.|
-|Material Interaction|-|-|
-|Energy Interaction|-|-|
-|Spatial interaction|-|-|
-
-
-
+Spatial interaction|The shooting unit system will be kept above the movement system|-|
 
 ## Sub System 1(MOVEMENT AND SENSE)
 
-|-|Sub System 2(Gesture glove)|Sub System 3(Crane arm and control)|
+|-|Sub System 2(mobile gyroscope)|Sub System 3(shooting unit and control)|
 |-|-|-|
 |Data Interaction|movement gesture is received|gesture based movement requires  data transfer|
 |Material Interaction|-|-|
 |Energy Interaction|-|-|
-|Spatial interaction|The moment system will be below the crane arm mechanism|-|
+|Spatial interaction|The moment system will be below the shooting unit mechanism|-|
 
 ## FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
@@ -112,13 +95,13 @@ Spatial interaction|The crane arm system will be kept above the movement system|
 | |The bot performs the functions accordingly|
 
 
-### CRANE ARM AND CONTROL
+### shooting unit AND CONTROL
 
 |USER|SYSTEM|
 |-|-|
-|Commands through the glove   | Picks the object.|
+|Commands through the mobile  | shoots the object.|
 |Provides gestures for the bot to reach the desired place|Moves accordingly|
-|Commands through the glove|Place the object|
+|Commands through the mobile|shoots the object|
 
 
  
