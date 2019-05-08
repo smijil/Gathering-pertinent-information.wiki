@@ -29,8 +29,7 @@
 |        |Places the object.|
 
 ## FUNCTIONAL TREE
-
-
+![Screenshot (30)](https://user-images.githubusercontent.com/46953458/57354739-e8b2c900-7189-11e9-9133-146a03df08a1.png)
 
 ## GLASS BOX REPRESENTATION
 
