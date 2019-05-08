@@ -32,6 +32,7 @@
 ![Screenshot (30)](https://user-images.githubusercontent.com/46953458/57354739-e8b2c900-7189-11e9-9133-146a03df08a1.png)
 
 ## GLASS BOX REPRESENTATION
+![Screenshot (31)](https://user-images.githubusercontent.com/46953458/57354908-75f61d80-718a-11e9-8656-e4f73fb5f5b6.png)
 
 
 
