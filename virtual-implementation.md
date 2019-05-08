@@ -14,23 +14,19 @@
 ## BOM
 |SI NO.|PART NAME|MATERIAL WITH WHICH PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |-|-|-|-|-|-|
-|1.|Chassis|Sheet metal|Tough, high strength(25-20-10)cm|1|cutting|
-|2.|Motor brackets|Sheet metal|-|4|Cutting and bending|
-|3.|Bread board|-|-|1|-|	
-|4.|Micro controller|-|Arduino mega AT2560|1|-|	
-|5.|Motor driver|-|2 channel relay|2|-|	
-|6.|DC motor|-|12V, 60rpm|2|-|	
-|7.|Sensor|-|IR_sensor|1|-|	
-|8.|Battery|-|12V|1|-|	
-|9.|Led|-|Basic led 5mm|1|-|	
-|10.|Wheels|-|-|4|-|	
-|11.|Resistor|-|10Kohm|1|-|	
-|12.|Nuts|-|-|16|-|	
-|13.|Jumper wires|-|-|25|-|
-|14.|Screws|-|-|16|-|	
+|1.|Chassis|acrylic sheet|Tough, high strength(25-20-10)cm|1|cutting|
+|2.|Motor brackets|Sheet metal|-|4|Cutting and bending|	
+|3.|Micro controller|-|Arduino uno|1|-|	
+|4.|Motor driver|-|2 channel relay|4|-|	
+|5.|DC motor|-|12V, 60rpm|5|-|		
+|6.|Battery|-|12V|1|-|	
+|7.|Wheels|-|-|4|-|	
+|8.|pcb|-|node MCU|1|-|	
+|9.|Nuts|-|-|16|-|	
+|10.|Screws|-|-|16|-|	
 
 
-#  SUBSYSTEM 2(CRANE ARM)
+#  SUBSYSTEM 2(shooting unit)
 
 
 ## 3D MODEL
@@ -45,12 +41,11 @@
 ## BOM
 |s.no|Part name|Material|Description|Quantity|Process|
 |-|-|-|-|-|-|
-|1|Linkages|metal|15 cm long link with one hole at the end|2|cutting|
+|1|steel plates|steel|-|4|cutting|
 |2|DC motor|10rpm,12 v|1|-|	
-|3|pulley|plastic|-|2|-|	
-|4|rope|-|40cm|1|-|	
-|5|box|metal sheet|3 sided, to contain actuator and support crane arm|1|cutting and bending|
-|6|hook|metal sheet|-|1|cutting, bending|
-|7|jumper wires|-|male to male and male to female|15|-|			
-|8|nuts and bolts|-|-|9|-|	
-
+|3|wood cross|wood|-|1|-|	
+|4|acrylic sheet|-|40cm|1|-|	
+|5|nails|metal|-|2|-|
+|6|jumper wires|-|male to male and male to female|15|-|			
+|7|nuts and bolts|-|-|9|-|	
+|8|foam sheet|polystyrene|3 mm thin sheet for body|3*3 feet|-|
