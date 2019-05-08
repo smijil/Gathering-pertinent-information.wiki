@@ -76,7 +76,10 @@ Spatial interaction|The shooting unit system will be kept above the movement sys
 
 ## FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
-![function tree](https://user-images.githubusercontent.com/46929012/53075568-85fb4b00-3513-11e9-8d3e-0b2f9b859e4d.png)
+
+![Screenshot (33)](https://user-images.githubusercontent.com/46953458/57355456-b30edf80-718b-11e9-8805-ee9d40d0f339.png)
+
+
 
 ![Screenshot (32)](https://user-images.githubusercontent.com/46953458/57355063-cec5b600-718a-11e9-987b-b7784778da85.png)
 
