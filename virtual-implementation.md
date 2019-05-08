@@ -10,7 +10,7 @@
 
 
 ## CIRCUIT DIAGRAM
-![](https://user-images.githubusercontent.com/46929012/56301301-2a38f100-6155-11e9-98f8-3e582655c086.png)
+![WhatsApp Image 2019-05-08 at 11 40 05 AM](https://user-images.githubusercontent.com/46953458/57357996-fb310080-7191-11e9-94b3-20096020b5e3.jpeg)
 
 
 ## BOM
