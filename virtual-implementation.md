@@ -39,7 +39,7 @@
 
 
 ## CIRCUIT DIAGRAM
-![](https://user-images.githubusercontent.com/46929012/56374217-4190e080-6220-11e9-982c-a17d869cfbf4.png)
+![WhatsApp Image 2019-05-08 at 11 29 57 AM](https://user-images.githubusercontent.com/46953458/57358124-54992f80-7192-11e9-996a-9570bd78f6c9.jpeg)
 
 ## BOM
 |s.no|Part name|Material|Description|Quantity|Process|
