@@ -1,0 +1,5 @@
+# ABSTRACT
+Our project is a gesture based crane. Basically, gesture controlled robotics is all about transmitting commands in the form of gestures and the machine(here, bot) performs accordingly. We have made a gesture based crane which moves around as commanded, and lifts object with the help of a hook which is present at the end of it's arm. This then drops the object at the desired location. Our project works on Arduino Mega. It also has a Bluetooth module which reccieves the signals from Smartphone through application created in MIT inventor.
+
+
+There is a lot of scope of gesture based robotics, be it the present or the future, the significance just keeps on increasing with time. This is because the gesture based machines, either virtual or physical, are very convenient to control. They are used in many fields like entertainment(gaming) , Military applications(bomb diffusion, inspection of land for mines) and sometimes in space projects also.
