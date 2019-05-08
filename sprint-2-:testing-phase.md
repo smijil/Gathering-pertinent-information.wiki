@@ -1,6 +1,6 @@
-# CRANE ARM
+# shooting unit 
 ## FABRICATION PLAN:
-Acrylic sheet of required dimensions was cut using laser cutting machine. These pieces of acrylic sheet were then combined to make the crane arm link and a sliding mechanism for the crane arm. A DC motor was attached to Arduino and the metal chassis, which controlled the length of a thread, on whose end was a hook. This thread is then hung around the linkage, on whose either ends a pulley is attached.
+The shooting unit consists of two units one which is made of steel plates and combined using screws and nuts, bolts, washers. It also has a wooden cross and a nails mechanism to shoot the bands. The stepper motor is joined to the wooden cross which rotates and shoots the bands.
 
 ## INTERACTION:
 This subsystem shares spatial interaction with subsystem 1, and data interaction with subsystem 1.
