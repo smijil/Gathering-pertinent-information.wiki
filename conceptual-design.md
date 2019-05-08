@@ -1,14 +1,10 @@
 ## Design a gesture based crane for a museum, it must be user friendly and must have maximum range of gesture control,and it should have an alternate mode for control from a device.It must have dimensions 10 *10 *15 inch,weighing not more than 3kg and and must be able to pick and place the object of upto 10 grams,the total budget should not exceed more than Rs.4000.It must be able to change its direction and must have maximum range. It must notify if there is any obstacle in the path.
 ## BLACK BOX REPRESENTATION
-![black box](https://user-images.githubusercontent.com/46929012/52626287-def62e00-2ed8-11e9-9189-8474b8d8f68f.png)
-
+![Screenshot (29)](https://user-images.githubusercontent.com/46953458/57354538-4f83b280-7189-11e9-94e9-4447339ef020.png)
 ## MAIN FUNCTIONS
 1. Gesture controlled propagation.
- 
-2. Notify the user by sensing of object.
-
-3. Lifting obstacle and placing it when stopped.
-
+2. Aiming.  
+3. Shooting.
 ## USER INTERACTION-SYSTEM BEHAVIOR TABLE
 # MOVEMENT
 
@@ -34,7 +30,7 @@
 
 ## FUNCTIONAL TREE
 
-![function tree](https://user-images.githubusercontent.com/46929012/52624645-32667d00-2ed5-11e9-9a32-e9133bb4ddae.png)
+
 
 ## GLASS BOX REPRESENTATION
 
