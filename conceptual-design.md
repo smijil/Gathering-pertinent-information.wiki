@@ -33,7 +33,6 @@
 
 ## GLASS BOX REPRESENTATION
 
-![glass box 01](https://user-images.githubusercontent.com/46929012/52787930-6b455400-3085-11e9-9b8c-8117f87ac6c8.png)
 
 
 ## MORPHOLOGICAL CHART
