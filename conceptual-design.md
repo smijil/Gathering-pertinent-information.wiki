@@ -16,20 +16,14 @@ and limited line of sight and has to be build in an affordable range of price.
 |Switch the device on|The device starts|
 |Provide signals through gestures|Move according to the gestures given|
 
-# OBSTACLE NOTIFICATION
-|USER|SYSTEM|
-|-|-|
-| Provide gestures so that the bot reaches the object.     |Sense the object|
-| |Stop|
-|       |Notify the user|
 
 # PLACE OBJECT
 |USER|SYSTEM|
 |-|-|
-|       |Lift the object.|
+|  Control the shooting unit through gestures    |Shooting Unit Moves.|
 |Move the bot through gestures.|Moves the object.|
-|Stops giving gestures when the bot is at the place where the object is to be dropped. |Stops|
-|        |Places the object.|
+|Stops giving gestures when the bot is at the place. |Stops|
+
 
 
 ## FUNCTIONAL TREE
