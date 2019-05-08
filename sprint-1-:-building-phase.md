@@ -4,7 +4,7 @@ Movement
 
 
 ## FABRICATION PLAN
-The steel rod needed some cutting work to make the slider mechanism . The DC motors are connected in series so they required soldering. Peices of foam board were used to reduce the friction between the acrylic sheet and the metal slider.
+The body will be built of foam sheet. The main chases will be built out of acrylic sheet (7 mm). 6 motors will be used, out of which 2 pairs of motors will be connected in parallel. For the shooting unit steel and acrylic sheet both of them will be used. Some amount of wood is also used., Along with a stepper motor.
 
 
 ## INTERACTION ASPECT DETAILS:
