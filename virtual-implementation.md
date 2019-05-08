@@ -4,7 +4,9 @@
 ![IMG-20190328-WA0010](https://user-images.githubusercontent.com/46953458/57350414-99fe3280-717b-11e9-8791-fab9c6a3848b.jpg)
 
 ## FLOW CHART
-![](https://user-images.githubusercontent.com/46929012/56468480-ae87be80-644a-11e9-93e7-7c117087f059.png)
+
+![Screenshot (38)](https://user-images.githubusercontent.com/46953458/57357349-59f57a80-7190-11e9-94eb-a63ee8c02270.png)
+
 
 
 ## CIRCUIT DIAGRAM
