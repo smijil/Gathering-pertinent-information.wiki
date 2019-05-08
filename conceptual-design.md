@@ -76,7 +76,8 @@ CONCEPT 2
 
 CONCEPT 3 
 
-![IMG_20190213_084108](https://user-images.githubusercontent.com/46953458/57363573-fcb4f580-719e-11e9-8b8c-ca9341344eaa.jpg)
+![IMG-20190328-WA0010](https://user-images.githubusercontent.com/46953458/57364129-27ec1480-71a0-11e9-8b06-5a4f8f338f3b.jpg)
+
 
 CONCEPT 4
 
