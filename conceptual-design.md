@@ -1,4 +1,7 @@
-## Design a gesture based crane for a museum, it must be user friendly and must have maximum range of gesture control,and it should have an alternate mode for control from a device.It must have dimensions 10 *10 *15 inch,weighing not more than 3kg and and must be able to pick and place the object of upto 10 grams,the total budget should not exceed more than Rs.4000.It must be able to change its direction and must have maximum range. It must notify if there is any obstacle in the path.
+## problem defination 
+Design a tank that is gesture controlled, electrically well insulated, is safe with enough space to store missiles
+and easy to use, with specific number of gestures, limited range of wireless transmission, limited size of the tank
+and limited line of sight and has to be build in an affordable range of price. 
 ## BLACK BOX REPRESENTATION
 ![Screenshot (29)](https://user-images.githubusercontent.com/46953458/57354538-4f83b280-7189-11e9-94e9-4447339ef020.png)
 ## MAIN FUNCTIONS
@@ -63,20 +66,19 @@ PICKING AND PLACING THE OBSTACLE|Linkage arm|Scissor mechanism| Pulley mechanism
 
 CONCEPT 1
 
- ![design 1bb](https://user-images.githubusercontent.com/46929012/52836206-d5a2d680-310f-11e9-9b6b-a62b4315e4a3.jpg)
+![IMG_20190213_114633](https://user-images.githubusercontent.com/46953458/57363556-f3c42400-719e-11e9-8820-d3871bb4bf6e.jpg)
+
 
 CONCEPT 2
 
-![design 2 e](https://user-images.githubusercontent.com/46929012/52836372-5366e200-3110-11e9-84f3-c7cc810f1040.jpg)
+![IMG_20190213_131603](https://user-images.githubusercontent.com/46953458/57363586-0179a980-719f-11e9-9ef5-bd7a58e8670b.jpg)
+
 
 CONCEPT 3 
 
-![design 3 e](https://user-images.githubusercontent.com/46929012/52836481-b5bfe280-3110-11e9-9e02-bab03730c732.jpg)
+![IMG_20190213_084108](https://user-images.githubusercontent.com/46953458/57363573-fcb4f580-719e-11e9-8b8c-ca9341344eaa.jpg)
 
 CONCEPT 4
 
-![design 4 e](https://user-images.githubusercontent.com/46929012/52836567-249d3b80-3111-11e9-9bb3-b0da76caeaa0.jpg)
+![IMG_20190213_121152](https://user-images.githubusercontent.com/46953458/57363568-f7f04180-719e-11e9-829a-61b51d6e6df9.jpg)
 
-CONCEPT 5
-
-![design 5](https://user-images.githubusercontent.com/46929012/53038494-e900c980-34a2-11e9-9330-583d82d7b0b0.jpg)
